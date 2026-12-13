@@ -16,7 +16,7 @@ Add all nine mods and patches to Absolver Mod Manager with one catalog link.
 ## Inventory and decks
 
 - **[Inventory Cleanup](manifests/inventoryduplicatecleanup-p.json) · 0.6.0** — Back up your save first. Open a clothing item's options and select **Keep 1 copy (+)** with your controller or mouse. Each press raises the limit by one, wrapping from 10 to 1. Choose **Clean up inventory** to preview the whole inventory. Check the count and Fragment reward before confirming. Colors count together. Broken, intact and distinct modded item definitions have separate limits. Equipped and locked items take priority.
-- **[Absolver Deck Bank](manifests/absolver-deck-bank.json) · 0.3.2 experimental** — Open **Meditation → Combat Deck** and press **F8** or click the right stick. Use **F6** to save and **F7** to load in the editor or practice. Naming a deck requires a keyboard.
+- **[Absolver Deck Bank](manifests/absolver-deck-bank.json) · 0.4.0 experimental** — Open **Meditation → Combat Deck** and press **F8** or click the right stick. Move the gold corners with the arrows, D-pad or left stick. Press **Enter**, **Xbox A** or **PlayStation ×** to open the highlighted folder. **V** cycles Xbox, PlayStation and automatic prompts. Press **2** to change weapons. **F6** saves and **F7** opens the bank from the editor or Practice. Naming a deck requires a keyboard. Keep only one Deck Bank entry enabled. Offline checks passed. Multiplayer with unmodded players is untested.
 
 ## Matchmaking
 
@@ -42,7 +42,7 @@ For the move and shop patches, load **Plus 1.2 → All Cosmetics 1.2.1 (optional
 
 ## Downloads and verification
 
-The [release downloads](https://github.com/bogorici-ui/absolver-mods/releases) contain one ZIP per mod. Each ZIP contains a PAK and a same-name SIG. Keep them together and enable only one copy of each mod. The game's base files and the Plus, All Cosmetics and Redux base mods are separate.
+Download the [Deck Bank 0.4.0 package](https://raw.githubusercontent.com/bogorici-ui/absolver-mods/8c4447961d8d5cf5e3d0ec660a13508506899867/downloads/Absolver-DeckBank-0.4.0-experimental.zip) or use the catalog for the latest version of each mod. The [release downloads](https://github.com/bogorici-ui/absolver-mods/releases) include the earlier Deck Bank 0.3.2 build. Each ZIP contains a PAK and a same-name SIG. Keep them together and enable only one copy of each mod. The game's base files and the Plus, All Cosmetics and Redux base mods are separate.
 
 The [catalog](catalog.json) points to [individual manifests](manifests) with download URLs, SHA-256 checksums, sizes in bytes, dependencies and conflicts. The packages were checked offline. In-game behavior and compatibility with newer base mods still need testing.
 
