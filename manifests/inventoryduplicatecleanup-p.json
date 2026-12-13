@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "inventoryduplicatecleanup-p",
+  "name": "Inventory Cleanup",
+  "version": "0.6.0",
+  "author": "Coovlen",
+  "description": "Keep 1 to 10 copies per clothing version across all colors. Broken and intact items count separately. Preview the salvage total before confirming. Back up your save first.",
+  "changelog": "Adds a controller-friendly copy selector above Clean up inventory. Equipped and locked items have priority.",
+  "download_url": "https://github.com/bogorici-ui/absolver-mods/releases/download/catalog-v1.0.0/inventoryduplicatecleanup-p.zip",
+  "sha256": "16c5e9a45298221b8dba3b9ec1d4c5e9a9621cda1b36afaf8e52a91b4bd9c459",
+  "size": 180977,
+  "requires": [],
+  "incompatible_with": [
+    "coovlen-plus-cosmetics-combined"
+  ]
+}

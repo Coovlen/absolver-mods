@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "matchmakeanywhereguard-p",
+  "name": "Matchmake Anywhere Guard",
+  "version": "0.1.0",
+  "author": "Coovlen",
+  "description": "Experimental solo search while roaming within one area. Disable the original Matchmake Anywhere. For Redux 3.0.1, load the compatibility patch last.",
+  "changelog": "Requests cancellation on death or area change. Start a new search manually afterward.",
+  "download_url": "https://github.com/bogorici-ui/absolver-mods/releases/download/catalog-v1.0.0/matchmakeanywhereguard-p.zip",
+  "sha256": "c7394115e6df8905d0121bdce9f75364ee7f73842cbc5d95e7085221a7092f6f",
+  "size": 257078,
+  "requires": [],
+  "incompatible_with": [
+    "matchmakeroam",
+    "pakchunk3-matchmakeroam",
+    "matchmake-anywhere",
+    "matchmake-anywhere-guard-test",
+    "coovlen-plus-cosmetics-combined"
+  ]
+}

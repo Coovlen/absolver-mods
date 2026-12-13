@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "karshifulltorso-p",
+  "name": "Karshi Full Torso - Surface-Fitted Skulls",
+  "version": "0.3.0",
+  "author": "Coovlen (coverage patch) and the Absolver Plus creators (original art and models)",
+  "description": "Full-torso skull design for Karshi Ceremonial Dye. Load after Absolver Plus 1.2 and other Karshi replacements. Remove the outer shirt to see the design.",
+  "changelog": "Refits the artwork around the ribs and waist across all six dyes.",
+  "download_url": "https://github.com/bogorici-ui/absolver-mods/releases/download/catalog-v1.0.0/karshifulltorso-p.zip",
+  "sha256": "63d1cf60f64e70590c31d7cf2c242afdc7ca9326460184a2553d4393f831948f",
+  "size": 8582860,
+  "requires": [
+    "absolver-plus"
+  ],
+  "incompatible_with": [
+    "coovlen-plus-cosmetics-combined"
+  ]
+}

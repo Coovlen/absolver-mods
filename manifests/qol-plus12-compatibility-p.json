@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "qol-plus12-compatibility-p",
+  "name": "QoL - Plus 1.2",
+  "version": "0.2.0",
+  "author": "Coovlen",
+  "description": "For Absolver Plus 1.2 without All Cosmetics. Lower shop costs, free respecs and 1 XP move learning. Load after Plus and before Blink Punch. Choose only one QoL build.",
+  "changelog": "Multiplies style learning progress by 10 while preserving style access requirements.",
+  "download_url": "https://github.com/bogorici-ui/absolver-mods/releases/download/catalog-v1.0.0/qol-plus12-compatibility-p.zip",
+  "sha256": "a015da6f9c20ab62a82830874ae6a31d2bd23a8c227b70df099974674a6d06c6",
+  "size": 224410,
+  "requires": [
+    "absolver-plus"
+  ],
+  "incompatible_with": [
+    "all-cosmetics",
+    "qol-plus12-cosmeticscompat-p",
+    "abosolver-redux",
+    "coovlen-plus-cosmetics-combined"
+  ]
+}

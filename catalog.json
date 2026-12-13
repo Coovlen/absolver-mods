@@ -1,0 +1,32 @@
+{
+  "name": "Coovlen's Absolver Mods",
+  "mods": [
+    {
+      "manifest_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/manifests/inventoryduplicatecleanup-p.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/manifests/absolver-deck-bank.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/manifests/matchmakeanywhereguard-p.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/manifests/redux-matchmake-compatibility.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/manifests/karshifulltorso-p.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/manifests/qol-plus12-compatibility-p.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/manifests/qol-plus12-cosmeticscompat-p.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/manifests/blinkpunch12fv3-p.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/manifests/mawashi12fblinkcompatvisibilityfix-p.json"
+    }
+  ]
+}

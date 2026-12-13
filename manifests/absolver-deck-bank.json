@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "absolver-deck-bank",
+  "name": "Absolver Deck Bank",
+  "version": "0.3.2-experimental",
+  "author": "Coovlen",
+  "description": "Experimental deck organizer for multiple mods, characters and styles. Open Combat Deck from Meditation and press F8 or click the right stick. Use a keyboard to name decks.",
+  "changelog": "Adds a deck browser, F6 to save and F7 to load from the editor or practice.",
+  "download_url": "https://github.com/bogorici-ui/absolver-mods/releases/download/catalog-v1.0.0/absolver-deck-bank.zip",
+  "sha256": "498b95e69ef173f807e0c2725f48b4df112780886faa22f4624b9dfbfe7129a8",
+  "size": 368010,
+  "requires": [],
+  "incompatible_with": []
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "redux-matchmake-compatibility",
+  "name": "Redux + Matchmake Anywhere Compatibility",
+  "version": "1.0.0-redux-3.0.1",
+  "author": "Coovlen",
+  "description": "Experimental patch for Redux 3.0.1 and Matchmake Anywhere Guard 0.1.0. Load after both. Other versions are unverified.",
+  "changelog": "Combines Redux altar and co-op behavior with Guard's matchmaking changes.",
+  "download_url": "https://github.com/bogorici-ui/absolver-mods/releases/download/catalog-v1.0.0/redux-matchmake-compatibility.zip",
+  "sha256": "eba1385e46567535f5d9c7f377755322d9f3e942d5387e079dcda5973148d3f5",
+  "size": 176831,
+  "requires": [
+    "abosolver-redux",
+    "matchmakeanywhereguard-p"
+  ],
+  "incompatible_with": [
+    "absolver-plus",
+    "coovlen-plus-cosmetics-combined"
+  ]
+}
