@@ -2,13 +2,13 @@
   "schema": 1,
   "id": "absolver-deck-bank",
   "name": "Absolver Deck Bank",
-  "version": "0.4.1-experimental",
+  "version": "0.4.2-experimental",
   "author": "Coovlen",
   "description": "Organize saved decks by mod, fighting style and weapon. Press F8 or click the right stick in Combat Deck. A keyboard is required to name decks. Tested offline only.",
-  "changelog": "Addresses the crash when leaving the editor after choosing a deck. Returning to Meditation no longer reattaches the deck list. Long names appear under the selected row. The training background is empty. The existing deck archive format is unchanged. Tested offline only.",
-  "download_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/a3db863cf9921f483f099080b41d82bf6809ac61/downloads/Absolver-DeckBank-0.4.1-experimental.zip",
-  "sha256": "4c305d9a6e964a5bd84479e965b8a59f87fbc01f57c30b44e24006e768769d07",
-  "size": 2273451,
+  "changelog": "Hover over a saved deck or highlight it with the keyboard or controller to preview the top-right sequence and alternative attack. Stats use the running game's data. Browsing leaves equipped decks and the archive unchanged. Includes the editor return fix and empty training background. Tested offline only.",
+  "download_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/66bc116d992dd7896f0abfc618bdbdeece129ddf/downloads/Absolver-DeckBank-0.4.2-experimental.zip",
+  "sha256": "7c06cadbc68193676627860f50b36f62c212c5efec73aa38ee43ff4bc353b615",
+  "size": 2280060,
   "requires": [],
   "incompatible_with": []
 }
