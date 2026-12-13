@@ -16,7 +16,7 @@ Use separate profiles for vanilla and Plus. Enable Matchmake Anywhere Guard only
 ## Inventory and decks
 
 - **[Inventory Cleanup](manifests/inventoryduplicatecleanup-p.json) · 0.6.0** — Back up your save first. Open a clothing item's options and select **Keep 1 copy (+)** with your controller or mouse. Each press raises the limit by one, wrapping from 10 to 1. Choose **Clean up inventory** to preview the whole inventory. Check the count and Fragment reward before confirming. Colors count together. Broken, intact and distinct modded item definitions have separate limits. Equipped and locked items take priority.
-- **[Absolver Deck Bank](manifests/absolver-deck-bank.json) · 0.4.0 experimental** — Open **Meditation → Combat Deck** and press **F8** or click the right stick. Move the gold corners with the arrows, D-pad or left stick. Press **Enter**, **Xbox A** or **PlayStation ×** to open the highlighted folder. **V** cycles Xbox, PlayStation and automatic prompts. Press **2** to change weapons. **F6** saves and **F7** opens the bank from the editor or Practice. Naming a deck requires a keyboard. Keep only one Deck Bank entry enabled. Offline checks passed. Multiplayer with unmodded players is untested.
+- **[Absolver Deck Bank](manifests/absolver-deck-bank.json) · 0.4.1 experimental** — This update addresses the crash on return from the editor and removes the floating character from the background. Open **Meditation → Combat Deck** and press **F8** or click the right stick. Move the gold corners with the arrows, D-pad or left stick. Press **Enter**, **Xbox A** or **PlayStation ×** to open the highlighted folder. **V** cycles Xbox, PlayStation and automatic prompts. Press **2** to change weapons. **F6** saves and **F7** opens the bank from the editor or Practice. Naming a deck requires a keyboard. Long names appear below the highlighted deck. Keep only one Deck Bank entry enabled. All 120 offline checks passed. Live gameplay and multiplayer remain unverified.
 
 ## Matchmaking · Vanilla only
 
@@ -35,7 +35,7 @@ Load **Plus 1.2 → Blink Punch v3 → Mawashi**. Skip Mawashi if you only want 
 
 ## Downloads and verification
 
-Use the [catalog](catalog.json) for current versions or download [Matchmake Anywhere Guard 0.2.0](https://raw.githubusercontent.com/bogorici-ui/absolver-mods/8beedd855fcb6416b5f4ced8544eb58d5b0290aa/downloads/Matchmake-Anywhere-Guard-Vanilla-0.2.0.zip) and [Deck Bank 0.4.0](https://raw.githubusercontent.com/bogorici-ui/absolver-mods/8c4447961d8d5cf5e3d0ec660a13508506899867/downloads/Absolver-DeckBank-0.4.0-experimental.zip) directly. Keep the PAK and matching SIG together. Enable only one version of each mod.
+Use the [catalog](catalog.json) for current versions or download [Matchmake Anywhere Guard 0.2.0](https://raw.githubusercontent.com/bogorici-ui/absolver-mods/8beedd855fcb6416b5f4ced8544eb58d5b0290aa/downloads/Matchmake-Anywhere-Guard-Vanilla-0.2.0.zip) and [Deck Bank 0.4.1](https://raw.githubusercontent.com/bogorici-ui/absolver-mods/a3db863cf9921f483f099080b41d82bf6809ac61/downloads/Absolver-DeckBank-0.4.1-experimental.zip) directly. Keep the PAK and matching SIG together. Enable only one version of each mod.
 
 The [individual manifests](manifests) list download links, SHA-256 checksums, file sizes, dependencies and conflicts. Guard passed offline checks with vanilla, Plus and Redux move lists. Live matchmaking, enemy spawning and respawning still need in-game testing.
 
