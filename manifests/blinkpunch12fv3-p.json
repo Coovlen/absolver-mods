@@ -4,7 +4,7 @@
   "name": "Blink Punch 12f v3",
   "version": "3.0.0",
   "author": "Coovlen",
-  "description": "Experimental 12-frame mid thrust for Absolver Plus 1.2. Load after Plus and any QoL patch, before Mawashi. Includes 1 XP move learning.",
+  "description": "Experimental 12-frame mid thrust for Absolver Plus 1.2. Load after Plus and before Mawashi. Includes 1 XP move learning.",
   "changelog": "Updates animation timing and keeps +6 on hit and +4 on block.",
   "download_url": "https://github.com/bogorici-ui/absolver-mods/releases/download/catalog-v1.0.0/blinkpunch12fv3-p.zip",
   "sha256": "4bb88d4088b215f6b5ae388876c991f92df277c82fbc9b941325075d5eb5ed1e",

@@ -1,20 +1,26 @@
 {
   "schema": 1,
   "id": "matchmakeanywhereguard-p",
-  "name": "Matchmake Anywhere Guard",
-  "version": "0.1.0",
+  "name": "Matchmake Anywhere Guard (Vanilla Only)",
+  "version": "0.2.0",
   "author": "Coovlen",
-  "description": "Experimental solo search while roaming within one area. Disable the original Matchmake Anywhere. For Redux 3.0.1, load the compatibility patch last.",
-  "changelog": "Requests cancellation on death or area change. Start a new search manually afterward.",
-  "download_url": "https://github.com/bogorici-ui/absolver-mods/releases/download/catalog-v1.0.0/matchmakeanywhereguard-p.zip",
-  "sha256": "c7394115e6df8905d0121bdce9f75364ee7f73842cbc5d95e7085221a7092f6f",
-  "size": 257078,
+  "description": "Vanilla only. Leave the altar while searching solo in the same area. Guard requests cancellation on death or area change. Queue again manually. Disable the original mod, Plus and Redux. Experimental.",
+  "changelog": "Checks all 247 vanilla move IDs before enabling roaming and its death and area guards. Keeps normal altar cancellation on other rosters. Tested offline.",
+  "download_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/8beedd855fcb6416b5f4ced8544eb58d5b0290aa/downloads/Matchmake-Anywhere-Guard-Vanilla-0.2.0.zip",
+  "sha256": "1fd69ab30669bf86d9dd6beb8b1d0cf00891289f502f7d45a98ff4524e02f7c9",
+  "size": 263490,
   "requires": [],
   "incompatible_with": [
     "matchmakeroam",
     "pakchunk3-matchmakeroam",
     "matchmake-anywhere",
     "matchmake-anywhere-guard-test",
-    "coovlen-plus-cosmetics-combined"
+    "coovlen-plus-cosmetics-combined",
+    "absolver-plus",
+    "abosolver-redux",
+    "absolver-redux",
+    "redux-matchmake-compatibility",
+    "blinkpunch12fv3-p",
+    "mawashi12fblinkcompatvisibilityfix-p"
   ]
 }
