@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ichigo-solo",
+  "name": "Ichigo - One PAK (Base Game)",
+  "version": "0.5.0",
+  "author": "Coovlen",
+  "description": "Standalone for unmodified gear lists. Adds four Ichigo items with cloth physics. No other mods required. Inventory import needed for missing items. Do not use with Redux or other gear list overrides. Model by Cyrone (CC BY 4.0).",
+  "changelog": "One PAK includes the outfit and gear registration for the original gear lists. No other mods required. Keeps the four IDs and the 0.4.0 cloth simulation.",
+  "download_url": "https://raw.githubusercontent.com/Coovlen/absolver-mods/66eb02bec6e803efaf0f8ea22efd667c8be0f899/downloads/Ichigo-One-PAK-Base-0.5.0.zip",
+  "sha256": "af8c37e31fbc865a11caccc3d8d6472da9e5699b327777696ea4afc8ce9c7d3b",
+  "size": 7213160,
+  "requires": [],
+  "incompatible_with": [
+    "ichigo-standalone",
+    "ichigo-local-compat",
+    "all-cosmetics",
+    "sword-reskins",
+    "abosolver-redux",
+    "absolver-plus",
+    "zero-weight-gear",
+    "zero-weight-zero-stats"
+  ]
+}

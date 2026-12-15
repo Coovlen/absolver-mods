@@ -21,6 +21,9 @@
     },
     {
       "manifest_url": "https://raw.githubusercontent.com/Coovlen/absolver-mods/main/manifests/ichigo-standalone.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/Coovlen/absolver-mods/main/manifests/ichigo-solo.json"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Coovlen’s Absolver Mods
 
-Use one catalog link to browse seven mods and patches in Absolver Mod Manager.
+Use one catalog link to browse eight mods and patches in Absolver Mod Manager.
 
 1. Open **Catalogs** in Absolver Mod Manager.
 2. Paste this URL into **Add a catalog link** and select **Add**.
@@ -15,16 +15,22 @@ Use separate profiles for vanilla and Plus. Enable Matchmake Anywhere Guard only
 
 ## Outfits
 
-**[Ichigo - Separate Outfit](manifests/ichigo-standalone.json) · 0.4.0** adds Shihakusho, Sandals, Hakama and Zangetsu as four separate items. The white ribbon has its own Unreal cloth simulation. Both body fits allow more movement in the sleeves, cuffs, sash tails and trouser pleats. The cloth meshes keep their detail at low view distance, which can cost more to render at a distance. Adapted from [Ichigo Kurosaki by Cyrone](https://sketchfab.com/3d-models/ichigo-kurosaki-4d874ca9990d4ea6a48cfe85f60a3f6d) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+**Ichigo 0.5.0** includes the Shihakusho overtop, sandals, Hakama trousers and Zangetsu as four separate items. Each download includes one PAK with item registration built in. Keep the matching SIG beside it. **Choose one build per profile.**
 
-**Upgrading from 0.2.1, 0.2.2 or 0.3.0** · Close the game, update the outfit and keep your existing compatibility patch enabled after it. Apply your profile. Your existing inventory entries still work.
+- **[Redux](https://raw.githubusercontent.com/Coovlen/absolver-mods/66eb02bec6e803efaf0f8ea22efd667c8be0f899/downloads/Ichigo-One-PAK-Redux-0.5.0.zip)** works with Redux 3.2, All Cosmetics 2.0.4 and Sword Reskins 1.2.1. Load Ichigo after both gear mods. The [Redux manifest](manifests/ichigo-standalone.json) updates the previous outfit in place.
+- **[Base Game](https://raw.githubusercontent.com/Coovlen/absolver-mods/66eb02bec6e803efaf0f8ea22efd667c8be0f899/downloads/Ichigo-One-PAK-Base-0.5.0.zip)** needs no other mods. Use this [standalone build](manifests/ichigo-solo.json) with the original gear lists. Keep it out of Redux, Plus and profiles with other gear list overrides.
 
-**First install** · The catalog installs the assets. You also need the local patch and an inventory import. Version 0.4.0 passed Blender playback and package checks. In-game cloth motion and multiplayer behavior remain unverified. The [previous build](https://raw.githubusercontent.com/Coovlen/absolver-mods/26bb6af8c1594d43dc023db5e9bc7ca5b3778009/downloads/Ichigo-Separate-Outfit-0.3.0.zip) uses the same four inventory entries.
+### Install or upgrade
 
-1. Close Absolver and back up your character. Install All Cosmetics 2.0.4 and Sword Reskins 1.2.1.
-2. Install the outfit and extract the [full ZIP with instructions](https://raw.githubusercontent.com/Coovlen/absolver-mods/e9d29107098d5d266300c2c34592ce508b4c0eec/downloads/Ichigo-Separate-Outfit-0.4.0.zip) to a working folder. Run `py -3 build_registration.py` there with Python 3.9 or newer.
-3. Import the generated `Ichigo-Local-Compatibility.zip` separately. Enable the outfit after both required mods and put the patch last. It extends the two gear lists. Other overrides of those lists can conflict.
-4. Use a compatible inventory editor to add one unequipped copy of each missing entry listed in `inventory.json`. The ZIP contains reference values and no save editor. Keep both PAKs enabled when loading the character or the game may drop the four items.
+1. Close Absolver and back up your character. Disable **Ichigo - Local Compatibility** if you used an earlier release.
+2. Install the appropriate Ichigo build from the catalog or import its ZIP once. Save and apply your profile. The old registration script and second PAK are no longer needed.
+3. Keep existing inventory entries. If any pieces are missing, use a compatible inventory editor to add just those entries from `inventory.json` unequipped. The PAK registers the pieces and leaves saves alone.
+
+Both builds take priority over the equipment and weapon lists while active. They preserve their supported source rows and append four entries. Switching to an incompatible profile or loading without registration can remove those pieces from your save.
+
+The sleeves, cuffs, sash, pleats and white ribbon retain the 0.4.0 cloth simulation. The item links, gear lists and packed meshes passed file checks. Live movement and multiplayer visibility remain unverified.
+
+Coovlen adapted [Ichigo Kurosaki by Cyrone](https://sketchfab.com/3d-models/ichigo-kurosaki-4d874ca9990d4ea6a48cfe85f60a3f6d) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Redux build integrates a compatibility patch for [J0KER’s gear lists](https://github.com/d13J0KER/absolver-mods).
 
 ## Inventory and decks
 
