@@ -1,6 +1,6 @@
 # Coovlen’s Absolver Mods
 
-Use one catalog link to browse six mods and patches in Absolver Mod Manager.
+Use one catalog link to browse seven mods and patches in Absolver Mod Manager.
 
 1. Open **Catalogs** in Absolver Mod Manager.
 2. Paste this URL into **Add a catalog link** and select **Add**.
@@ -12,6 +12,17 @@ Use one catalog link to browse six mods and patches in Absolver Mod Manager.
 3. Find **Coovlen's Absolver Mods** and choose the mods that fit your setup. Close the game before applying changes.
 
 Use separate profiles for vanilla and Plus. Enable Matchmake Anywhere Guard only in your vanilla profile.
+
+## Outfits
+
+**[Ichigo - Separate Outfit](manifests/ichigo-standalone.json) · 0.2.1** adds Shihakusho, Sandals, Hakama and Zangetsu as four separate items. This version smooths the clothing and tucks the lining inside both cuffs. Adapted from [Ichigo Kurosaki by Cyrone](https://sketchfab.com/3d-models/ichigo-kurosaki-4d874ca9990d4ea6a48cfe85f60a3f6d) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+**The catalog installs the assets. You also need the local patch and an inventory import.** Tested on Redux 3.2 in solo Practice. Multiplayer behavior is unverified.
+
+1. Close Absolver and back up your character. Install All Cosmetics 2.0.4 and Sword Reskins 1.2.1.
+2. Install the outfit and extract the [full ZIP with instructions](https://raw.githubusercontent.com/Coovlen/absolver-mods/14838184ffb23d758a3f80a32610a30d450bdec6/downloads/Ichigo-Separate-Outfit-0.2.1.zip) to a working folder. Run `py -3 build_registration.py` there with Python 3.9 or newer.
+3. Import the generated `Ichigo-Local-Compatibility.zip` separately. Enable the outfit after both required mods and put the patch last. It extends the two gear lists. Other overrides of those lists can conflict.
+4. Use a compatible inventory editor to add one unequipped copy of each missing entry listed in `inventory.json`. The ZIP contains reference values and no save editor. Keep both PAKs enabled when loading the character or the game may drop the four items.
 
 ## Inventory and decks
 

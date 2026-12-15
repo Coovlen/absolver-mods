@@ -18,6 +18,9 @@
     },
     {
       "manifest_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/manifests/mawashi12fblinkcompatvisibilityfix-p.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/Coovlen/absolver-mods/main/manifests/ichigo-standalone.json"
     }
   ]
 }

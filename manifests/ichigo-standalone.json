@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "ichigo-standalone",
+  "name": "Ichigo - Separate Outfit",
+  "version": "0.2.1",
+  "author": "Coovlen",
+  "description": "Advanced setup for Redux 3.2. Includes Shihakusho, Sandals, Hakama and Zangetsu by Cyrone (CC BY 4.0), adapted by Coovlen. Requires All Cosmetics 2.0.4, Sword Reskins 1.2.1, a local registration patch and a separate inventory import. Read the setup instructions before loading your character.",
+  "changelog": "Four independent gear IDs with their own item tables, icons, smoothed clothing for both body fits and corrected cuff lining. Extract the download and run build_registration.py to create the second ZIP. Keep both PAKs enabled. Tested in solo Practice. Multiplayer behavior is unverified.",
+  "download_url": "https://raw.githubusercontent.com/Coovlen/absolver-mods/14838184ffb23d758a3f80a32610a30d450bdec6/downloads/Ichigo-Separate-Outfit-0.2.1.zip",
+  "sha256": "34a717c23cc93d9c519069fd9bab173b95adee4621f872db28c2e5bf1094138e",
+  "size": 3045964,
+  "requires": [
+    "all-cosmetics",
+    "sword-reskins"
+  ],
+  "incompatible_with": []
+}
