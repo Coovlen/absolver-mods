@@ -15,14 +15,14 @@ Use separate profiles for vanilla and Plus. Enable Matchmake Anywhere Guard only
 
 ## Outfits
 
-**[Ichigo - Separate Outfit](manifests/ichigo-standalone.json) · 0.2.2** adds Shihakusho, Sandals, Hakama and Zangetsu as four separate items. Version 0.2.2 turns the Zangetsu model around the hand attachment to match the game’s sword orientation. The smoothed clothing and tucked cuffs are unchanged. Adapted from [Ichigo Kurosaki by Cyrone](https://sketchfab.com/3d-models/ichigo-kurosaki-4d874ca9990d4ea6a48cfe85f60a3f6d) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+**[Ichigo - Separate Outfit](manifests/ichigo-standalone.json) · 0.3.0** adds Shihakusho, Sandals, Hakama and Zangetsu as four separate items. The Blender refit adds fuller sleeves, longer sash ties and smoother trouser pleats. Close-up meshes include experimental Unreal cloth for both body fits. The corrected sword orientation carries over. Adapted from [Ichigo Kurosaki by Cyrone](https://sketchfab.com/3d-models/ichigo-kurosaki-4d874ca9990d4ea6a48cfe85f60a3f6d) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-**Upgrading from 0.2.1** · Close the game, update the outfit and keep your existing compatibility patch enabled after it. Apply your profile. Your existing inventory entries still work.
+**Upgrading from 0.2.1 or 0.2.2** · Close the game, update the outfit and keep your existing compatibility patch enabled after it. Apply your profile. Your existing inventory entries still work.
 
-**First install** · The catalog installs the assets. You also need the local patch and an inventory import. The outfit was tested on Redux 3.2 in solo Practice on 0.2.1. The new rotation was verified against the reference mesh. Multiplayer behavior is unverified.
+**First install** · The catalog installs the assets. You also need the local patch and an inventory import. Version 0.3.0 passed Blender playback and package checks. In-game cloth motion and multiplayer behavior are unverified. The [previous build](https://raw.githubusercontent.com/Coovlen/absolver-mods/b8b8f63168d17faa87395e3f3dbd4549a1df81a9/downloads/Ichigo-Separate-Outfit-0.2.2.zip) uses the same four inventory entries.
 
 1. Close Absolver and back up your character. Install All Cosmetics 2.0.4 and Sword Reskins 1.2.1.
-2. Install the outfit and extract the [full ZIP with instructions](https://raw.githubusercontent.com/Coovlen/absolver-mods/b8b8f63168d17faa87395e3f3dbd4549a1df81a9/downloads/Ichigo-Separate-Outfit-0.2.2.zip) to a working folder. Run `py -3 build_registration.py` there with Python 3.9 or newer.
+2. Install the outfit and extract the [full ZIP with instructions](https://raw.githubusercontent.com/Coovlen/absolver-mods/26bb6af8c1594d43dc023db5e9bc7ca5b3778009/downloads/Ichigo-Separate-Outfit-0.3.0.zip) to a working folder. Run `py -3 build_registration.py` there with Python 3.9 or newer.
 3. Import the generated `Ichigo-Local-Compatibility.zip` separately. Enable the outfit after both required mods and put the patch last. It extends the two gear lists. Other overrides of those lists can conflict.
 4. Use a compatible inventory editor to add one unequipped copy of each missing entry listed in `inventory.json`. The ZIP contains reference values and no save editor. Keep both PAKs enabled when loading the character or the game may drop the four items.
 
