@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "absolver-equipment-bank",
+  "name": "Absolver Equipment Bank",
+  "version": "0.1.0-experimental",
+  "author": "Coovlen",
+  "description": "Save, preview and restore named outfits from Equipment > Protections. Press F8 or click the right stick. Experimental, tested offline only.",
+  "changelog": "Keeps all nine protection slots, including empty positions. Load into the selected preset with confirmation and per-slot Undo. Rename, overwrite, delete and restore saved outfits. Requires matching gear and dye in your current inventory.",
+  "download_url": "https://raw.githubusercontent.com/Coovlen/absolver-mods/48a59d04d665810325ca02188f98d6f967480f38/downloads/Absolver-EquipmentBank-0.1.0-experimental.zip",
+  "sha256": "06130056af6b426231be1a7b600ee366c6cfefd767809cfcb77c21c090f1d008",
+  "size": 253980,
+  "requires": [],
+  "incompatible_with": []
+}
