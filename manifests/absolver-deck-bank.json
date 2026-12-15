@@ -2,13 +2,13 @@
   "schema": 1,
   "id": "absolver-deck-bank",
   "name": "Absolver Deck Bank",
-  "version": "0.4.6-experimental",
+  "version": "0.4.7-experimental",
   "author": "Coovlen",
   "description": "Organize saved decks by mod, fighting style and weapon. Press F8 or click the right stick in Combat Deck. A keyboard is required to name decks. Tested offline only.",
-  "changelog": "F6 Save deck and F7 Load deck use the game's white keycaps and transparent prompt row. Esc or B now closes Deck Bank on release to keep Back from also leaving Practice. Existing decks and shortcuts are unchanged. Tested offline only.",
-  "download_url": "https://raw.githubusercontent.com/Coovlen/absolver-mods/bc9ee752017bfa020fa650a2f0508f1529681204/downloads/Absolver-DeckBank-0.4.6-experimental.zip",
-  "sha256": "81c7bde2a6bb9e44da3ff5293e8ecb484cf66aedf22edb29aaa7cfb029ae708c",
-  "size": 2286211,
+  "changelog": "Fixes a case where a hidden Deck Bank could block Back after Load or Edit. The editor refreshes the loaded slot and keeps its usual exit validation. Edit from Practice releases the bank controls before switching screens. Saved deck format and keyboard prompts are unchanged. Tested offline only.",
+  "download_url": "https://raw.githubusercontent.com/Coovlen/absolver-mods/beb9fc745a4e536e329ef123b74b84b3969b6267/downloads/Absolver-DeckBank-0.4.7-experimental.zip",
+  "sha256": "749dbe122cfb115192c636eee8d79fd3a368b4a467eab158098ff90fb59eac88",
+  "size": 2287581,
   "requires": [],
   "incompatible_with": []
 }
