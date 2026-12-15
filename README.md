@@ -6,7 +6,7 @@ Use one catalog link to browse five mods and patches in Absolver Mod Manager.
 2. Paste this URL into **Add a catalog link** and select **Add**.
 
    ```text
-   https://raw.githubusercontent.com/bogorici-ui/absolver-mods/main/catalog.json
+   https://raw.githubusercontent.com/Coovlen/absolver-mods/main/catalog.json
    ```
 
 3. Find **Coovlen's Absolver Mods** and choose the mods that fit your setup. Close the game before applying changes.
@@ -16,7 +16,7 @@ Use separate profiles for vanilla and Plus. Enable Matchmake Anywhere Guard only
 ## Inventory and decks
 
 - **[Inventory Cleanup](manifests/inventoryduplicatecleanup-p.json) · 0.6.0** — Back up your save first. Open a clothing item's options and select **Keep 1 copy (+)** with your controller or mouse. Each press raises the limit by one, wrapping from 10 to 1. Choose **Clean up inventory** to preview the whole inventory. Check the count and Fragment reward before confirming. Colors count together. Broken, intact and distinct modded item definitions have separate limits. Equipped and locked items take priority.
-- **[Absolver Deck Bank](manifests/absolver-deck-bank.json) · 0.4.4 experimental** — Hover over a saved deck or highlight it to preview its top-right sequence and alternative attack. Stats come from the running game. This version corrects the menu lookup that stopped the Practice and editor shortcuts from opening Deck Bank. Open **Meditation → Combat Deck** and press **F8** or click the right stick. Move the gold corners with the arrows, D-pad or left stick. Press **Enter**, **Xbox A** or **PlayStation ×** to open the highlighted folder. **V** cycles Xbox, PlayStation and automatic prompts. Press **2** to change weapons. In Practice and the editor, **F6** opens Save deck and **F7** opens Load deck. In Practice, hold **Left Alt** to show the cursor and click either prompt. Naming a deck requires a keyboard. Long names appear below the highlighted deck. Keep only one Deck Bank entry enabled. All 152 offline checks passed. Live gameplay and multiplayer remain unverified.
+- **[Absolver Deck Bank](manifests/absolver-deck-bank.json) · 0.4.5 experimental** — Hover over a saved deck or highlight it to preview its top-right sequence and alternative attack. Stats come from the running game. This version corrects the menu lookup that stopped the Practice and editor shortcuts from opening Deck Bank. Open **Meditation → Combat Deck** and press **F8** or click the right stick. Move the gold corners with the arrows, D-pad or left stick. Press **Enter**, **Xbox A** or **PlayStation ×** to open the highlighted folder. **V** cycles Xbox, PlayStation and automatic prompts. Press **2** to change weapons. In Practice and the editor, **F6** opens Save deck and **F7** opens Load deck. The prompts follow the last input device. Tap the right stick to load or hold it for half a second to save. Naming a deck requires a keyboard. Long names appear below the highlighted deck. Keep only one Deck Bank entry enabled. All 163 offline checks passed. Live gameplay and multiplayer remain unverified.
 
 ## Matchmaking · Vanilla only
 
@@ -35,7 +35,7 @@ Load **Plus 1.2 → Blink Punch v3 → Mawashi**. Skip Mawashi if you only want 
 
 ## Downloads and verification
 
-Use the [catalog](catalog.json) for current versions or download [Matchmake Anywhere Guard 0.2.0](https://raw.githubusercontent.com/bogorici-ui/absolver-mods/8beedd855fcb6416b5f4ced8544eb58d5b0290aa/downloads/Matchmake-Anywhere-Guard-Vanilla-0.2.0.zip) and [Deck Bank 0.4.4](https://raw.githubusercontent.com/bogorici-ui/absolver-mods/2452982460f3df78945c628378c58d0e95c5aa15/downloads/Absolver-DeckBank-0.4.4-experimental.zip) directly. Keep the PAK and matching SIG together. Enable only one version of each mod.
+Use the [catalog](catalog.json) for current versions or download [Matchmake Anywhere Guard 0.2.0](https://raw.githubusercontent.com/bogorici-ui/absolver-mods/8beedd855fcb6416b5f4ced8544eb58d5b0290aa/downloads/Matchmake-Anywhere-Guard-Vanilla-0.2.0.zip) and [Deck Bank 0.4.5](https://raw.githubusercontent.com/Coovlen/absolver-mods/c2bb3b8ef2ff9bb94ea268cbb643407077c664a5/downloads/Absolver-DeckBank-0.4.5-experimental.zip) directly. Keep the PAK and matching SIG together. Enable only one version of each mod.
 
 The [individual manifests](manifests) list download links, SHA-256 checksums, file sizes, dependencies and conflicts. Guard passed offline checks with vanilla, Plus and Redux move lists. Live matchmaking, enemy spawning and respawning still need in-game testing.
 

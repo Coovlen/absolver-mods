@@ -2,13 +2,13 @@
   "schema": 1,
   "id": "absolver-deck-bank",
   "name": "Absolver Deck Bank",
-  "version": "0.4.4-experimental",
+  "version": "0.4.5-experimental",
   "author": "Coovlen",
   "description": "Organize saved decks by mod, fighting style and weapon. Press F8 or click the right stick in Combat Deck. A keyboard is required to name decks. Tested offline only.",
-  "changelog": "Corrects the menu lookup used by F6 Save deck and F7 Load deck, including mouse clicks in Practice and the editor. Only the two menu indices changed in the game assets. Keeps existing saves, previews and gameplay unchanged. Tested offline only.",
-  "download_url": "https://raw.githubusercontent.com/bogorici-ui/absolver-mods/2452982460f3df78945c628378c58d0e95c5aa15/downloads/Absolver-DeckBank-0.4.4-experimental.zip",
-  "sha256": "ffa37d7f0c00510db43a90729edfa9eb3f048e4feca7cdb033f5a07133ac7b3b",
-  "size": 2281297,
+  "changelog": "Fixes the Practice and editor menu lookup. Prompts follow keyboard or controller input. F6 opens Save and F7 opens Load. Tap the right stick to load or hold it for half a second to save. No Left Alt required. Keeps saved decks and top-right previews. Tested offline only.",
+  "download_url": "https://raw.githubusercontent.com/Coovlen/absolver-mods/c2bb3b8ef2ff9bb94ea268cbb643407077c664a5/downloads/Absolver-DeckBank-0.4.5-experimental.zip",
+  "sha256": "326f8accc1c18930096fdeee9a4f4ab763f903defa82fadcd4e0b9651e9f5922",
+  "size": 2283296,
   "requires": [],
   "incompatible_with": []
 }
